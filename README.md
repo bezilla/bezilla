@@ -1,7 +1,13 @@
 ## Paul Bezilla
 
-Infrastructure and platform engineer. Kubernetes, observability, reliability,
-and cloud systems.
+Twenty years in infrastructure, platform and DevOps engineering. Kubernetes,
+observability, reliability, and cloud systems.
+
+- **[terragrunt-reference-architecture](https://github.com/bezilla/terragrunt-reference-architecture)**:
+  AWS in OpenTofu and Terragrunt, with EKS, Aurora and keyless CI across
+  management, staging and prod accounts.
+- **[switchyard](https://github.com/bezilla/switchyard)**: an LLM gateway in Go,
+  with failover, circuit breaking, spend budgets and Grafana dashboards.
 
 ### Recent projects
 
